@@ -20,4 +20,12 @@ The implementation is a bit hairy, since it is basically just me banging the hel
 
 The NDK is in use because the program needs GLSL shaders, which are only available since OpenGL 2.0, which is only available through the NDK as of right now. The downside of using the NDK is that it isn't future compatible in case of new processors, since the code is indeed compiled down to machine code.
 
-All the interesting code is in [[http://bitbucket.org/maghoff/android-metaballs/src/tip/jni/gl_code.cpp|jni/gl_code.cpp]].
+All the interesting code is in [[http://bitbucket.org/maghoff/android-metaballs/src/tip/jni/gl_code.cpp|jni/gl_code.cpp]]. It is a pretty straight-forward metaballs-implementation, and you can read about those [[http://en.wikipedia.org/wiki/Metaballs|everywhere]]. The only exciting things are that the balls have colours, and that the space is a torus -- when a ball exits the screen, it comes in at the opposite end.
+
+=== Colours ===
+
+In order to get colours, I first assign one colour to each ball. The contribution from each ball to each fragment/pixel is then multiplied by a four dimensional vector (vec4), where the fourth element is set to 1.0. The fourth element -- let's just call it alpha -- is then equal to the traditional metaballs value.
+
+When the summation of contributions from each ball is done, the colour value is divided by the alpha, in order to normalize it. Now, the accumulated colour is an interpolation between the metaballs, but the brightness of it is constant.
+
+A function of the alpha is then multiplied in, to get the threshold effect.
