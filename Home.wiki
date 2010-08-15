@@ -39,6 +39,6 @@ Random ideas:
  * Interactivity: The ability to drag balls with touch input
  * Interactivity: The ability to create a new gravitational point by poking at the screen
 
-== Comments/feedback, etc ==
+== Comments, feedback, etc ==
 
 Comments are very welcome. Please [[http://bitbucket.org/maghoff/android-metaballs/issues?status=new&status=open|raise an issue]] if you have any :)
