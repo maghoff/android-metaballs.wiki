@@ -32,7 +32,7 @@ A function of the alpha is then multiplied in, to get the threshold effect.
 
 == Future prospects ==
 
-This is just a kind of a proof of concept. I don't see myself working much more with this project. But it would be cool if you extended it! I'll gladly accept patches :)
+This is just a kind of proof of concept. I don't see myself working much more with this project. But it would be cool if you extended it! I'll gladly accept patches :)
 
 Random ideas:
 
