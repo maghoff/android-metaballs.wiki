@@ -1,6 +1,8 @@
 == Android Metaballs ==
 
-[[http://www.youtube.com/watch?v=VqLGawWTFN8|Watch the video on YouTube]]
+[[http://www.youtube.com/watch?v=VqLGawWTFN8|{{http://i.imgur.com/fqSdMl.jpg|}}]]
+
+[[http://www.youtube.com/watch?v=VqLGawWTFN8|Watch the video on YouTube!]]
 
 == Run it yourself! ==
 
