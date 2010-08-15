@@ -30,6 +30,15 @@ When the summation of contributions from each ball is done, the colour value is 
 
 A function of the alpha is then multiplied in, to get the threshold effect.
 
+== Future prospects ==
+
+This is just a kind of a proof of concept. I don't see myself working much more with this project. But it would be cool if you extended it! I'll gladly accept patches :)
+
+Random ideas:
+
+ * Interactivity: The ability to drag balls with touch input
+ * Interactivity: The ability to create a new gravitational point by poking at the screen
+
 == Comments/feedback, etc ==
 
 Comments are very welcome. Please [[http://bitbucket.org/maghoff/android-metaballs/issues?status=new&status=open|raise an issue]] if you have any :)
