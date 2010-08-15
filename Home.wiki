@@ -8,4 +8,4 @@ You will need Android 2.0 or newer, with SDK version 5 or higher.
 
 In practice, I run it beautifully on my HTC Legend. Good luck.
 
-[[http://bitbucket.org/maghoff/android-metaballs/downloads/Metaballs.apk|{{http://qrcode.kaywa.com/img.php?s=5&d=http%3A%2F%2Fmunkeliv.ath.cx%2F%7Emag%2FMetaballs.apk|}}]]
+[[http://munkeliv.ath.cx/~mag/Metaballs.apk|{{http://qrcode.kaywa.com/img.php?s=5&d=http%3A%2F%2Fmunkeliv.ath.cx%2F%7Emag%2FMetaballs.apk|}}]]
