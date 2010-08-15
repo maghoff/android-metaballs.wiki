@@ -9,3 +9,13 @@ You will need Android 2.0 or newer, with SDK version 5 or higher.
 In practice, I run it beautifully on my HTC Legend. Good luck.
 
 [[http://munkeliv.ath.cx/~mag/Metaballs.apk|{{http://qrcode.kaywa.com/img.php?s=5&d=http%3A%2F%2Fmunkeliv.ath.cx%2F%7Emag%2FMetaballs.apk|}}]]
+
+You can for example use the "Goggles"-application available on the Market to scan this QR-code.
+
+== The implementation ==
+
+The implementation is a bit hairy, since it is basically just me banging the hello-gl2 example in the [[http://developer.android.com/sdk/ndk/index.html|Native Development Kit (NDK)]] into submission.
+
+The NDK is in use because the program needs GLSL shaders, which are only available since OpenGL 2.0, which is only available through the NDK as of right now. The downside of using the NDK is that it isn't future compatible in case of new processors, since the code is indeed compiled down to machine code.
+
+All the interesting code is in [[http://bitbucket.org/maghoff/android-metaballs/src/tip/jni/gl_code.cpp|jni/gl_code.cpp]].
