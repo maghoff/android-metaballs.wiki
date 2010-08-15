@@ -41,4 +41,4 @@ Random ideas:
 
 == Comments, feedback, etc ==
 
-Comments are very welcome. Please [[http://bitbucket.org/maghoff/android-metaballs/issues?status=new&status=open|raise an issue]] if you have any :)
+Comments are very welcome. Please [[http://bitbucket.org/maghoff/android-metaballs/issues?status=new&status=open|raise an issue]] (or [[https://bitbucket.org/account/notifications/send/?receiver=maghoff|send a bitbucket message]]) if you have any :)
