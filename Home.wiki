@@ -29,3 +29,7 @@ In order to get colours, I first assign one colour to each ball. The contributio
 When the summation of contributions from each ball is done, the colour value is divided by the alpha, in order to normalize it. Now, the accumulated colour is an interpolation between the metaballs, but the brightness of it is constant.
 
 A function of the alpha is then multiplied in, to get the threshold effect.
+
+== Comments/feedback, etc ==
+
+Comments are very welcome. Please [[http://bitbucket.org/maghoff/android-metaballs/issues?status=new&status=open|raise an issue]] if you have any :)
