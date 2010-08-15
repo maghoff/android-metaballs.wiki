@@ -1,3 +1,11 @@
 == Android Metaballs ==
 
 [[http://www.youtube.com/watch?v=VqLGawWTFN8|Watch the video on YouTube]]
+
+== Run it yourself! ==
+
+You will need Android 2.0 or newer, with SDK version 5 or higher.
+
+In practice, I run it beautifully on my HTC Legend. Good luck.
+
+[[http://bitbucket.org/maghoff/android-metaballs/downloads/Metaballs.apk|{{http://qrcode.kaywa.com/img.php?s=6&d=http%3A%2F%2Fbitbucket.org%2Fmaghoff%2Fandroid-]]metaballs%2Fdownloads%2FMetaballs.apk|}}]]
