@@ -6,13 +6,19 @@
 
 == Run it yourself! ==
 
-You will need Android 2.0 or newer, with SDK version 5 or higher.
-
-In practice, I run it beautifully on my HTC Legend. Good luck.
-
 [[http://dl.dropbox.com/u/8495475/Metaballs.apk|{{http://qrcode.kaywa.com/img.php?s=5&d=http%3A%2F%2Fdl.dropbox.com%2Fu%2F8495475%2FMetaballs.apk|}}]]
 
-You can for example use the "Goggles"-application available on the Market to scan this QR-code.
+You can for example use the "Google Goggles"-application available on the Market to scan this QR-code, or browse here on the phone, and click the image to follow the same link.
+
+You will need Android 2.0 or newer, with SDK version 5 or higher.
+
+In practice:
+
+ * It runs beautifully on HTC Legend
+ * It runs slowly on HTC Desire (and therefore probably the Nexus One), because of the much higher resolution. The amount of work per frame is directly proportional to the count of pixels on the screen; Compared to the Legend, the Desire has 2.5 times the amount of pixels, but just 1.7 times the cycles per second
+ * I have also seen it look more like copper bars on one phone. I have no idea why
+
+Good luck :)
 
 == The implementation ==
 
