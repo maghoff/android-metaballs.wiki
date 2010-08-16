@@ -15,7 +15,7 @@ You will need Android 2.0 or newer, with SDK version 5 or higher.
 In practice:
 
  * It runs beautifully on HTC Legend
- * It runs slowly on HTC Desire (and therefore probably the Nexus One), because of the much higher resolution. The amount of work per frame is directly proportional to the count of pixels on the screen; Compared to the Legend, the Desire has 2.5 times the amount of pixels, but just 1.7 times the cycles per second
+ * It runs slowly on HTC Desire (and therefore probably the Nexus One), because of the much higher resolution. The amount of work per frame is directly proportional to the count of pixels on the screen. Compared to the Legend, the Desire has 2.5 times the amount of pixels, but just 1.7 times the cycles per second
  * I have also seen it look more like copper bars on one phone. I have no idea why
 
 Good luck :)
